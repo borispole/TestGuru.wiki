@@ -1,0 +1,1 @@
+![](https://github.com/BorisPoluianov/TestGuru/commit/356a273bf000bc9f831cd498e97cd88b4c09396b#diff-1bf4513ecf37a2ddc436311d5a8d3f7d)
