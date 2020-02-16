@@ -1,0 +1,1 @@
+![](https://github.com/BorisPoluianov/TestGuru/blob/master/TestGuru%20ERD.png)
