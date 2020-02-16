@@ -1,1 +1,0 @@
-![](file:///home/boris_poluianov/Downloads/TestGuru%20ERD.png)
